@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Automation Tools Download</title>
+  <meta name="description" content="Dark water-shadow download page for Automation Tools with smart ref detection.">
+  <link rel="icon" type="image/png" href="automation.png">
+  <link rel="apple-touch-icon" href="automation.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="water-layer layer-one"></div>
+  <div class="water-layer layer-two"></div>
+  <div class="shadow-ring ring-one"></div>
+  <div class="shadow-ring ring-two"></div>
+
+  <main class="page-shell">
+    <section class="store-page">
+      <div class="store-top reveal">
+        <div class="app-icon">
+          <img src="automation.png" alt="Automation Tools app icon">
+        </div>
+        <div class="app-meta">
+          <h1>Automation Tools</h1>
+          <p class="chip-sub">Auto post and number extract toolkit</p>
+          <p class="eyebrow">Tools</p>
+        </div>
+      </div>
+
+      <div class="stats-row reveal delay-1">
+        <div class="stat-item">
+          <strong>4.9</strong>
+          <span>Rating</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <strong>Secure</strong>
+          <span>Download</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <strong>Fast</strong>
+          <span>Install</span>
+        </div>
+      </div>
+
+      <div class="action-row reveal delay-2">
+        <button class="download-btn" id="downloadBtn" type="button">Download</button>
+      </div>
+
+      <section class="store-section reveal delay-2">
+        <h2>About this app</h2>
+        <p class="subcopy">Auto post and number extract in one fast workflow.</p>
+      </section>
+
+      <section class="store-section reveal delay-3">
+        <div class="ref-line">
+          <h2>Detected ref</h2>
+          <strong id="refValue">No ref found</strong>
+        </div>
+        <p class="ref-help" id="refHelp">
+          Supports `?ref=123abck`, `#ref=123abck`, and `#?ref=123abck`.
+        </p>
+      </section>
+    </section>
+  </main>
+
+  <div class="toast" id="toast">Ready.</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
